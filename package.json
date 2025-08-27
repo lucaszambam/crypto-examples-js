@@ -1,0 +1,11 @@
+{
+  "name": "crypto-examples-js",
+  "version": "1.0.0",
+  "description": "Exemplos de criptografia simétrica, assimétrica e híbrida em Node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
